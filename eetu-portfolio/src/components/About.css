@@ -1,0 +1,38 @@
+.about {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid #333;
+    padding: 20px;
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-color);
+}
+
+.card h3 {
+    color: var(--accent-color);
+    margin-bottom: 10px;
+}
+
+.card.highlight {
+    border-color: var(--secondary-color);
+    background: rgba(255, 0, 255, 0.05);
+}
+
+.card.highlight h3 {
+    color: var(--secondary-color);
+}

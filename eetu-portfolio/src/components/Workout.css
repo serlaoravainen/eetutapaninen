@@ -1,0 +1,123 @@
+.workout {
+    padding: 50px 20px;
+    text-align: center;
+    background: #0f0f0f;
+}
+
+.stats-container {
+    max-width: 600px;
+    margin: 0 auto 40px;
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+.stat-row {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.stat-label {
+    display: block;
+    margin-bottom: 5px;
+    color: #aaa;
+    font-weight: bold;
+}
+
+.stat-bar-container {
+    height: 20px;
+    background: #333;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+
+.stat-bar {
+    height: 100%;
+    transition: width 1s ease-out;
+}
+
+.right-arm {
+    background: linear-gradient(90deg, #ff0000, #ff5500);
+}
+
+.left-arm {
+    background: #555;
+}
+
+.cardio {
+    background: #0055ff;
+}
+
+.stat-value {
+    font-size: 0.8rem;
+    color: var(--accent-color);
+    font-family: 'Courier New', monospace;
+}
+
+.inventory-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.inventory-item {
+    background: #222;
+    padding: 15px;
+    border-radius: 8px;
+    width: 150px;
+    border: 2px solid #444;
+}
+
+.inventory-item.critical {
+    border-color: #ff0000;
+    animation: pulse-red 2s infinite;
+}
+
+.inventory-item.empty {
+    border-color: #555;
+    opacity: 0.7;
+}
+
+.inventory-item.active {
+    border-color: var(--accent-color);
+}
+
+.inv-icon {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.inv-name {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.inv-status {
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.critical .inv-status {
+    color: #ff0000;
+}
+
+.active .inv-status {
+    color: var(--accent-color);
+}
+
+@keyframes pulse-red {
+    0% {
+        box-shadow: 0 0 0 rgba(255, 0, 0, 0);
+    }
+
+    50% {
+        box-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+    }
+
+    100% {
+        box-shadow: 0 0 0 rgba(255, 0, 0, 0);
+    }
+}

@@ -1,0 +1,8 @@
+/* App-specific styles */
+.app-container {
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}

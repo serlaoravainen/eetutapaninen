@@ -1,0 +1,65 @@
+.diet {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.diet-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.diet-item {
+    background: #222;
+    padding: 30px;
+    border-radius: 15px;
+    width: 250px;
+    border: 1px solid #444;
+    transition: all 0.3s;
+}
+
+.diet-item:hover {
+    background: #333;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px var(--accent-color);
+}
+
+.diet-item .icon {
+    font-size: 4rem;
+    margin-bottom: 15px;
+}
+
+.diet-item h3 {
+    color: var(--accent-color);
+    margin-bottom: 10px;
+}
+
+.desc {
+    font-style: italic;
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+.stats {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    background: #111;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.stats li {
+    margin-bottom: 5px;
+    color: #ccc;
+    display: flex;
+    justify-content: space-between;
+}
+
+.stats li::before {
+    content: '>';
+    color: var(--accent-color);
+    margin-right: 10px;
+}
